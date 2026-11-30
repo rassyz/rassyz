@@ -44,10 +44,10 @@
 ## 🏃‍♂️ Running Journey
 
 **Statistics (2026)**
-- **Total distance:** 733.4 km
-- **Total runs:** 88
+- **Total distance:** 739.5 km
+- **Total runs:** 89
 - **Longest run:** 23.01 km
-- **Total elevation:** 1,413 m
+- **Total elevation:** 1,424 m
 
 **Monthly volume (2026):**
 ```
@@ -61,7 +61,7 @@ Jul  █████░░░░░░░    79.2 km
 Aug  ████████░░░░   114.7 km
 Sep  ███████░░░░░    97.6 km
 Oct  ███░░░░░░░░░    40.1 km
-Nov  █████░░░░░░░    69.0 km  (as of Nov 23)
+Nov  █████░░░░░░░    75.1 km  (as of Nov 30)
 Dec  ░░░░░░░░░░░░     0.0 km
 ```
 <!-- STRAVA:END -->
